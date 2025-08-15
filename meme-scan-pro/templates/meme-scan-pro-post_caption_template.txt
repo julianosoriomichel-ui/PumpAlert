@@ -1,0 +1,10 @@
+📈 Top 3 Meme-Coin Social Spikes — {DATE}
+
+{LINE1}
+{LINE2}
+{LINE3}
+
+—
+Paper strategy PnL (to date): ${TOTAL_PNL} | Win rate: {WINRATE}%
+Note: This is a paper-trading demo. Not financial advice.
+#crypto #memecoins #trading #onchain #defi
